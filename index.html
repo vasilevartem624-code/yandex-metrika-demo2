@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мир Путешествий — Открой новые горизонты</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">Travel<span>World</span></a>
+            <button class="burger" id="burgerBtn" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">Главная</a></li>
+                    <li><a href="#destinations" class="nav-link">Направления</a></li>
+                    <li><a href="#about" class="nav-link">О нас</a></li>
+                    <li><a href="#contacts" class="nav-link">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero" style="background-image: url('images/hero.jpg');">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>Исследуйте мир вместе с нами</h1>
+            <p>Незабываемые маршруты, живописные уголки планеты и яркие впечатления в каждом туре.</p>
+            <a href="#destinations" class="btn btn-primary">Выбрать тур</a>
+        </div>
+    </section>
+
+    <section id="destinations" class="destinations">
+        <div class="container">
+            <h2 class="section-title">Популярные направления</h2>
+            
+            <div class="filter-buttons">
+                <button class="btn-filter active" data-filter="all">Все</button>
+                <button class="btn-filter" data-filter="nature">Природа</button>
+                <button class="btn-filter" data-filter="beach">Пляжи</button>
+                <button class="btn-filter" data-filter="city">Города</button>
+            </div>
+
+            <div class="cards-grid">
+                <article class="card" data-category="nature">
+                    <div class="card-img-wrap">
+                        <img src="images/mountains.jpg" alt="Альпийские вершины">
+                        <button class="btn-like" aria-label="В избранное" title="Добавить в избранное">&#9825;</button>
+                    </div>
+                    <div class="card-body">
+                        <span class="card-tag">Природа</span>
+                        <h3>Альпийские вершины</h3>
+                        <p>Походы по живописным горным тропам, чистый воздух и панорамные виды на заснеженные пики.</p>
+                        <div class="card-footer">
+                            <span class="price">от 45 000 ₽</span>
+                            <button class="btn btn-secondary btn-details" 
+                                data-title="Альпийские вершины" 
+                                data-desc="7-дневный треккинг-тур с опытным гидом. Включено проживание в горных шале, завтраки и трансфер из аэропорта."
+                                data-price="45 000 ₽">Подробнее</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card" data-category="beach">
+                    <div class="card-img-wrap">
+                        <img src="images/beach.jpg" alt="Тропический рай">
+                        <button class="btn-like" aria-label="В избранное" title="Добавить в избранное">&#9825;</button>
+                    </div>
+                    <div class="card-body">
+                        <span class="card-tag">Пляжи</span>
+                        <h3>Тропический рай</h3>
+                        <p>Белоснежные пляжи, лазурный океан, коралловые рифы и закаты под шум прибоя.</p>
+                        <div class="card-footer">
+                            <span class="price">от 68 000 ₽</span>
+                            <button class="btn btn-secondary btn-details" 
+                                data-title="Тропический рай" 
+                                data-desc="10 дней полного релакса на побережье. В программу входят морские прогулки, снорклинг и экскурсия на необитаемый остров."
+                                data-price="68 000 ₽">Подробнее</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card" data-category="city">
+                    <div class="card-img-wrap">
+                        <img src="images/city.jpg" alt="Огни мегаполиса">
+                        <button class="btn-like" aria-label="В избранное" title="Добавить в избранное">&#9825;</button>
+                    </div>
+                    <div class="card-body">
+                        <span class="card-tag">Города</span>
+                        <h3>Огни мегаполиса</h3>
+                        <p>Современная архитектура, гастрономические туры, музеи мирового уровня и ночная жизнь.</p>
+                        <div class="card-footer">
+                            <span class="price">от 39 000 ₽</span>
+                            <button class="btn btn-secondary btn-details" 
+                                data-title="Огни мегаполиса" 
+                                data-desc="5 насыщенных дней в сердце культурной столицы. Обзорные экскурсии, билеты в главные галереи и вечерний круиз."
+                                data-price="39 000 ₽">Подробнее</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card" data-category="nature">
+                    <div class="card-img-wrap">
+                        <img src="images/forest.jpg" alt="Заповедные леса">
+                        <button class="btn-like" aria-label="В избранное" title="Добавить в избранное">&#9825;</button>
+                    </div>
+                    <div class="card-body">
+                        <span class="card-tag">Природа</span>
+                        <h3>Заповедные леса</h3>
+                        <p>Уединенный отдых среди вековых хвойных лесов, лесных озер и экологических маршрутов.</p>
+                        <div class="card-footer">
+                            <span class="price">от 28 000 ₽</span>
+                            <button class="btn btn-secondary btn-details" 
+                                data-title="Заповедные леса" 
+                                data-desc="4 дня перезагрузки на природе. Проживание в уютных эко-домиках, баня на дровах и прогулки на байдарках."
+                                data-price="28 000 ₽">Подробнее</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container about-content">
+            <h2>Почему выбирают нас?</h2>
+            <p>Мы организуем авторские путешествия более 8 лет. Подбираем проверенные маршруты, заботимся о комфорте и безопасности каждого участника.</p>
+            <div class="stats">
+                <div class="stat-item">
+                    <strong>120+</strong>
+                    <span>Маршрутов</span>
+                </div>
+                <div class="stat-item">
+                    <strong>15 000+</strong>
+                    <span>Довольных туристов</span>
+                </div>
+                <div class="stat-item">
+                    <strong>24/7</strong>
+                    <span>Поддержка в пути</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacts" class="footer">
+        <div class="container footer-content">
+            <div>
+                <h3>TravelWorld</h3>
+                <p>Ваш проводник в мир ярких путешествий.</p>
+            </div>
+            <div>
+                <p>Email: info@travelworld.example</p>
+                <p>Телефон: +7 (900) 123-45-67</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal" id="tourModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal" aria-label="Закрыть">&times;</button>
+            <h3 id="modalTitle">Название тура</h3>
+            <p id="modalDesc">Описание тура</p>
+            <p class="modal-price">Стоимость: <strong id="modalPrice">0 ₽</strong></p>
+            <form id="bookingForm" class="booking-form">
+                <input type="text" id="userName" placeholder="Ваше имя" required>
+                <input type="tel" id="userPhone" placeholder="Ваш телефон" required>
+                <button type="submit" class="btn btn-primary">Забронировать тур</button>
+            </form>
+            <p id="bookingMessage" class="booking-message"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
